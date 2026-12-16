@@ -1,0 +1,3 @@
+# 第 1 章实验依赖（免 Key 搜索版：用 ddgs 替代 tavily-python）
+python-dotenv==1.2.4
+ddgs==9.16.1
