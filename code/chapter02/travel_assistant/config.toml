@@ -1,0 +1,11 @@
+# 相对路径以本目录为起点；只在 .env 中填写密钥。
+max_calls = 10
+max_tools = 16
+max_searches = 4
+output_dir = "runs"
+task = "读取 A.md 中的旅行偏好和 B.md 中的行程约束，搜索相关资料，为我安排桂林三日游。给出路线、交通建议、预算估算和需确认的事项，并附实际搜索所得的来源链接。将方案保存为 itinerary.md，再回读确认。"
+
+[plugins]
+mcp = false
+skill = false
+discovery = false
