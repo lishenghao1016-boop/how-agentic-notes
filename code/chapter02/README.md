@@ -18,7 +18,9 @@
 ```text
 code/chapter02/
 ├── .python-version
-├── README.md                 # 本文件
+├── README.md                 # 本文件（实验说明）
+├── notes.md                  # 第 2 章学习笔记（原 notes/chapter02.md）
+├── checkin.md                # 打卡稿（原 checkins/2026-12-18-chapter02-normal.md）
 ├── travel_assistant/         # 主程序（登记表、行程工具、Harness、MCP/Skill/发现入口）
 │   ├── run.py                # 基础版入口，支持 --mock / --mcp / --skill / --discovery / --mock-maps / --maps
 │   ├── route_experiment.py   # 路线实验入口（2-3 / 2-4 / 2-5），支持 --mock 与 --mock --check
