@@ -1,0 +1,19 @@
+[project]
+name = "travel-assistant-context"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "Markdown==3.10",
+    "python-dotenv==1.2.4",
+    "tavily-python==0.8.4",
+    "jsonschema==4.26.0",
+    "tiktoken==0.14.0",
+    # 个人实验改动（同第 1、2 章）：未配置 Tavily 时用免 Key 的 ddgs 搜索。
+    "ddgs==9.16.1",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp==1.26.0", "pydantic-settings==2.12.0"]
+
+[tool.uv]
+package = false

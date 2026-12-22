@@ -1,0 +1,22 @@
+# 相对路径以本目录为起点；只在 .env 中填写密钥。
+max_calls = 10
+max_tools = 16
+max_searches = 4
+output_dir = "runs"
+task = "读取 A.md 中的旅行偏好和 B.md 中的行程约束，搜索相关资料，为我安排桂林三日游。给出路线、交通建议、预算估算和需确认的事项，并附实际搜索所得的来源链接。将方案保存为 itinerary.md，再回读确认。"
+
+[plugins]
+mcp = false
+skill = false
+discovery = false
+
+[context]
+max_tokens = 12000
+reserve_tokens = 3000
+
+# 默认任务明确确认的要求；更换资料时同步修改。--task 自定义任务不加载这组值。
+# 个人实验改动（同第 1、2 章）：示例目的地由杭州两日游替换为桂林三日游。
+[constraints]
+budget_yuan = 2200
+walk_km_per_day = 8
+return_by = "第三天 17:00 前返回桂林市区取行李"

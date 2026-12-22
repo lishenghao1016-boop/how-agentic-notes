@@ -1,0 +1,17 @@
+{
+  "provider": "DeepSeek",
+  "chat_endpoint": "https://api.deepseek.com/chat/completions",
+  "models_endpoint": "https://api.deepseek.com/models",
+  "request_options": {
+    "max_tokens": 64,
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "notes": "模型ID通过models接口实时查询后选择。替换服务时同时核对接口及request_options；这些参数并非所有服务都支持。",
+  "cache_isolation_field": "user_id"
+}

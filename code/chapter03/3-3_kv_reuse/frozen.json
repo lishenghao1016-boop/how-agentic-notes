@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-12-22T10:39:06.561055+00:00",
+  "files": {
+    "experiment.py": "d28f8794ca014f25875628812c15ef88c2ed6d862338fd04e5a75b7d2010b47d",
+    "verify_run.py": "965efc42040dc3d2d970e148b70ab4ff19683c473fec879693cef36a0c655d4b",
+    "assets.py": "c48520ff8e4f58fcdd67d5fa6b2a2df1c4f990ad4893227b233e3d2cba13b628",
+    "models.json": "d60dfa00fb317ad397218d6109a845899699f4ba94e791737b901b31f4c0dec9",
+    "protocol.json": "813b1b5758ae346e3c2a9c35c0a9c164e85907ca5197e2b6a6d221d96b8bf7e0",
+    "cases.json": "50ab681ec8c0eea086f1e3809a323e5e22765c0a28d901661570acf1de3f7fea",
+    "asset_manifest.json": "358c9f3ff75d863a79c19b69130d8a84916e169fee9442d41c6e4ca4941bdc02",
+    "modeling_llama.py": "0108c9ddea94cadf55de878eb0e78bba0a8cf26349b3253f6d2f0c63d1805dd0",
+    "cache_utils.py": "136b3d85b4496b6c4d614a676bdfd4f32e926b88eafe9a88c7cf1e173e8390b5"
+  },
+  "model_profile": "smollm2-135m"
+}
