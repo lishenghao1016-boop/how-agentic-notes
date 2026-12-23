@@ -1,0 +1,28 @@
+# Install from code/chapter04/travel_assistant/.
+# Exported from the accompanying uv.lock.
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.29.0
+idna==3.20
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+markdown-it-py==4.3.0
+mdurl==0.1.2
+numpy==2.5.3
+python-dotenv==1.2.4
+rank-bm25==0.2.2
+referencing==0.37.0
+regex==2026.11.30
+requests==2.34.2
+rpds-py==2026.9.1
+tavily-python==0.8.4
+tiktoken==0.14.0
+typing-extensions==4.16.0
+urllib3==2.8.0
