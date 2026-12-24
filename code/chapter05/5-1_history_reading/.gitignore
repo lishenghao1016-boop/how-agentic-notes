@@ -1,0 +1,9 @@
+.venv*/
+.env
+__pycache__/
+data/
+runs/
+
+# Complete public inputs, answers and failures for the teaching reader.
+!teaching/reading_budget_v1/**
+teaching/**/__pycache__/

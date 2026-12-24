@@ -1,0 +1,21 @@
+{
+  "scope": "Two public development records to validate the original write/evolution path; no QA evaluation.",
+  "source_url": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/data/locomo10.json",
+  "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "sample_id": "conv-47",
+  "source_index": 6,
+  "records": [
+    {
+      "id": "D23:13",
+      "speaker": "James",
+      "date": "9:23 pm on 4 September, 2022",
+      "text": "Yes, two days ago I signed up for a cooking class. I never liked cooking, but I felt that I wanted to learn something new. At the first lesson we prepared several simple dishes. I got a great omelette the first time!"
+    },
+    {
+      "id": "D23:15",
+      "speaker": "James",
+      "date": "9:23 pm on 4 September, 2022",
+      "text": "At only $10 per class, it's very cheap! Also, I made meringue there and they taught us how to make the dough."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repo": "jjyaoao/how-agentic-feya-memory-writer",
+  "revision": "0c0530fb256e0155890b074fe838767ef4be0217",
+  "files": {
+    "adapter_config.json": "83786bb53ab40aff07280e95d30544fc4076d6442d9caf3eb93959546efb4d3b",
+    "adapter_model.safetensors": "a112087b728cc8165a54458ea75172cb13f7f847d250b337f12ce34a71cd541e",
+    "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+    "chat_template.jinja": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "evaluation.md": "0b3e8d67d88a7dcdec247a70807a3738a5f94bfcb8f0b1c518d9cb8d7d760ff6",
+    "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "README.md": "204fbdbe34afa514a385893b1d89da32c585d15083593a2ecd3220ee2846ce79",
+    "special_tokens_map.json": "a36726f7fe394c1324021cac4a9ee3ad6c4f6285c0d98721f9b0b95888ec9905",
+    "tokenizer.json": "de053c72a4ae289224ac988558897303006ceea1db22f30b97d0d856969ea6b9",
+    "tokenizer_config.json": "3244d5080f7755d3ca3a0786ad5afe8b95b543191ab13a8b268cc247325d2a23",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "release.json": "20cf647df3e7c8c74b56d934889854122b692009a738770d09c548932ee6f6f7"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "upstream": {
+    "repository": "https://github.com/WujiangXu/A-mem",
+    "commit": "0c8039f28fdcc08189a23c07a3437d9d2482f9c2",
+    "entry": "memory_layer.py (original, not robust)"
+  },
+  "embedding": {
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "files": [
+    {
+      "path": "upstream/A-mem/README.md",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/README.md",
+      "algorithm": "sha256",
+      "digest": "411288846bc456a3e7dbb00e6f879b46a559f3752835aed4023f580cdafbd36e"
+    },
+    {
+      "path": "upstream/A-mem/LICENSE",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/LICENSE",
+      "algorithm": "sha256",
+      "digest": "025a4a7762131be135bc34c8916d82996844f4dce35c53a464149a672dab5001"
+    },
+    {
+      "path": "upstream/A-mem/requirements.txt",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/requirements.txt",
+      "algorithm": "sha256",
+      "digest": "cf293493dd357c6bce7a30fee5df0e6ebe55bea4fe00c90972e8ca11ece9a169"
+    },
+    {
+      "path": "upstream/A-mem/memory_layer.py",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/memory_layer.py",
+      "algorithm": "sha256",
+      "digest": "b9a5b5797881b25c5524b98a543b22a1bbbcc7f285437ca667a5673e7f293eba"
+    },
+    {
+      "path": "upstream/A-mem/test_advanced.py",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/test_advanced.py",
+      "algorithm": "sha256",
+      "digest": "7559e34cdd6a3993bf50bf4795342ec39bce91b1220d56ed206df021196c408a"
+    },
+    {
+      "path": "upstream/A-mem/utils.py",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/utils.py",
+      "algorithm": "sha256",
+      "digest": "778236a617d27b7b9c2d0f052bb9e873586194960431cfa5935dd2302c66e73b"
+    },
+    {
+      "path": "upstream/A-mem/load_dataset.py",
+      "url": "https://raw.githubusercontent.com/WujiangXu/A-mem/0c8039f28fdcc08189a23c07a3437d9d2482f9c2/load_dataset.py",
+      "algorithm": "sha256",
+      "digest": "b249429a6624e6e79e5e099c90bfcf7ab96c8fd40f3b1074b750dd0b2823661b"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/1_Pooling/config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "d1514c3162bbe87b343f565fadc62e6c06f04f03"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/README.md",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md",
+      "algorithm": "git_blob_sha1",
+      "digest": "44af2e3b0fa3a0b6239e48422972bf755f28fde0"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/config_sentence_transformers.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "fd1b291129c607e5d49799f87cb219b27f98acdf"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/model.safetensors",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors",
+      "algorithm": "sha256",
+      "digest": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/modules.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/sentence_bert_config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "59d594003bf59880a884c574bf88ef7555bb0202"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/special_tokens_map.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/tokenizer.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "cb202bfe2e3c98645018a6d12f182a434c9d3e02"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/tokenizer_config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json",
+      "algorithm": "git_blob_sha1",
+      "digest": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0"
+    },
+    {
+      "path": "models/all-MiniLM-L6-v2/vocab.txt",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt",
+      "algorithm": "git_blob_sha1",
+      "digest": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+    }
+  ]
+}

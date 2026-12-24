@@ -1,0 +1,11 @@
+{
+  "id": "reading-july",
+  "key": "daily_reading_minutes",
+  "scope": "读书计划",
+  "valid_from": "2026-07-01",
+  "received_on": "2026-06-28",
+  "operation": "set",
+  "value": "30",
+  "source_text": "七月一日起，这项读书计划每天改为三十分钟。",
+  "quote": "七月一日起，这项读书计划每天改为三十分钟。"
+}

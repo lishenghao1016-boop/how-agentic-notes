@@ -1,0 +1,7 @@
+.venv*/
+.env
+__pycache__/
+runs/
+
+# Include the SQLite evidence used by the portable history reading.
+!teaching/walking_versions_v1/**

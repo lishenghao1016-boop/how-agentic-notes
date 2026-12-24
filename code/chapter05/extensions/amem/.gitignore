@@ -1,0 +1,15 @@
+.venv*/
+.env
+__pycache__/
+models/
+upstream/
+work/
+*.part
+
+# Frozen teaching evidence includes the exact upstream source used by its plans.
+!results/pet_topic_20261009_stop/**
+!results/pet_topic_20261009_stop02/**
+!results/official_pet_topic_20261009_v1/**
+!results/official_pet_topic_nonthinking_20261009_v1/**
+!results/official_pet_topic_literal_20261009_v1/**
+!results/metadata_transfer_20261009_v1/**

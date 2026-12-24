@@ -1,0 +1,28 @@
+{
+  "provenance": "教材人工编写的受控中文对话；不含真实用户隐私，也不是公开基准成绩。",
+  "split": "活动领域、措辞家族和参数范围均分离；同一完整对话不会跨集合。",
+  "limitations": "模板变体相关；只验证局部修改、未决事项、确认、第三方信息和闲聊；不代表开放域记忆水平。",
+  "counts": {
+    "train": {
+      "conversations": 360,
+      "turns": 1800,
+      "domains": 10,
+      "wording_families": 6,
+      "sha256": "804108f782a0c46d89216da9c60c3277d8534c9a11027ca7becefa8c4f955263"
+    },
+    "dev": {
+      "conversations": 16,
+      "turns": 80,
+      "domains": 4,
+      "wording_families": 2,
+      "sha256": "97cd55ed1cb9f14978a4f5c8964830f8b5306acbca37c89b661e806de60ca0bc"
+    },
+    "test": {
+      "conversations": 16,
+      "turns": 80,
+      "domains": 4,
+      "wording_families": 2,
+      "sha256": "75ee9ca41aa78eadc0a9f6a3a0e895f756d9239169a69e2608384e0e3ab14445"
+    }
+  }
+}

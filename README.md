@@ -17,3 +17,4 @@
 | 第 2 章 工具与执行 | [第 2 章学习笔记](code/chapter02/notes.md) | [工具与执行（桂林三日游）](code/chapter02/README.md) |
 | 第 3 章 理解上下文 | [第 3 章学习笔记](code/chapter03/notes.md) | [理解上下文（桂林三日游）](code/chapter03/README.md) |
 | 第 4 章 知识与记忆 | [第 4 章学习笔记](code/chapter04/notes.md) | [知识与记忆](code/chapter04/README.md) |
+| 第 5 章 智能体记忆 | [第 5 章学习笔记](code/chapter05/notes.md) | [智能体记忆（Feya）](code/chapter05/README.md) |

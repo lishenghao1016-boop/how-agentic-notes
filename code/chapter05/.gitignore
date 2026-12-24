@@ -1,0 +1,10 @@
+upstream/
+models/
+data/raw/
+.venv*/
+.cache/
+runs/
+work/
+.env
+*.zip
+__pycache__/

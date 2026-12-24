@@ -1,0 +1,9 @@
+.venv*/
+.env
+__pycache__/
+data/
+runs/
+
+# Frozen public QA evidence used by the read-only teaching entry.
+!teaching/qa_readback_v1/**
+teaching/**/__pycache__/
